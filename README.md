@@ -5,6 +5,9 @@ The project demonstrates basic 3D graphics concepts including transformations, r
 
 ## Credits: The LearnOpenGL website by Joey De Vries
 
+## Preview
+![Rotating Cube](assets/DemoImage.png)
+
 ## Features
 
 - Renders a 3D cube
