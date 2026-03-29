@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/graduate/Development/OpenGLWork/3DCube/build",
+  "command": "/usr/bin/c++ -DASSETS_PATH=\\\"/home/graduate/Development/OpenGLWork/3DCube/assets\\\" -DSHADER_PATH=\\\"/home/graduate/Development/OpenGLWork/3DCube/shaders\\\" -I/home/graduate/Development/OpenGLWork/3DCube/include  -o CMakeFiles/ThreeDCube.dir/main.cpp.o -c /home/graduate/Development/OpenGLWork/3DCube/main.cpp",
+  "file": "/home/graduate/Development/OpenGLWork/3DCube/main.cpp",
+  "output": "CMakeFiles/ThreeDCube.dir/main.cpp.o"
+},
+{
+  "directory": "/home/graduate/Development/OpenGLWork/3DCube/build",
+  "command": "/usr/bin/cc -DASSETS_PATH=\\\"/home/graduate/Development/OpenGLWork/3DCube/assets\\\" -DSHADER_PATH=\\\"/home/graduate/Development/OpenGLWork/3DCube/shaders\\\" -I/home/graduate/Development/OpenGLWork/3DCube/include  -o CMakeFiles/ThreeDCube.dir/src/glad.c.o -c /home/graduate/Development/OpenGLWork/3DCube/src/glad.c",
+  "file": "/home/graduate/Development/OpenGLWork/3DCube/src/glad.c",
+  "output": "CMakeFiles/ThreeDCube.dir/src/glad.c.o"
+},
+{
+  "directory": "/home/graduate/Development/OpenGLWork/3DCube/build",
+  "command": "/usr/bin/c++ -DASSETS_PATH=\\\"/home/graduate/Development/OpenGLWork/3DCube/assets\\\" -DSHADER_PATH=\\\"/home/graduate/Development/OpenGLWork/3DCube/shaders\\\" -I/home/graduate/Development/OpenGLWork/3DCube/include  -o CMakeFiles/ThreeDCube.dir/src/shader.cpp.o -c /home/graduate/Development/OpenGLWork/3DCube/src/shader.cpp",
+  "file": "/home/graduate/Development/OpenGLWork/3DCube/src/shader.cpp",
+  "output": "CMakeFiles/ThreeDCube.dir/src/shader.cpp.o"
+}
+]

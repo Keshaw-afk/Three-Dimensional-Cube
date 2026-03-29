@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/ThreeDCube.dir/link.d CMakeFiles/ThreeDCube.dir/main.cpp.o CMakeFiles/ThreeDCube.dir/src/glad.c.o CMakeFiles/ThreeDCube.dir/src/shader.cpp.o -o ThreeDCube  /usr/local/lib64/libglfw3.a -ldl /usr/lib64/librt.a -lm -ldl
